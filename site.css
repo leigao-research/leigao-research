@@ -15,3 +15,7 @@
 .progress-panel li{margin:6px 0;font-size:.9rem}
 @media(max-width:900px){.tag-group{grid-template-columns:1fr;gap:5px}.career-grid{grid-template-columns:1fr}}
 @media(max-width:650px){.tag-group strong{padding-top:0}.progress-panel{padding:14px}}
+
+.work-intro{margin:12px 0 0;max-width:var(--text)}
+.work-intro a{text-decoration:underline;text-underline-offset:.15em}
+.section[id]{scroll-margin-top:4.5rem}
