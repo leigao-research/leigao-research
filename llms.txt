@@ -1,47 +1,36 @@
 # Lei Gao / 高磊
 
-Primary public research identity hub:
-https://lei-gao.com/
+Personal academic website: https://lei-gao.com/
+Research: https://lei-gao.com/research.html
+Academic profiles and research records: https://lei-gao.com/verification.html
+Simplified Chinese: https://lei-gao.com/zh-cn.html
+Traditional Chinese: https://lei-gao.com/zh-hant.html
 
-Chinese pages:
-- Simplified Chinese: https://lei-gao.com/zh-cn.html
-- Traditional Chinese: https://lei-gao.com/zh-hant.html
+Lei Gao researches human oversight of AI systems, public-sector AI and autonomous agents.
 
-Lei Gao (高磊) is an AI Governance and Human Oversight researcher and Visiting Research Fellow at the Centre for Asian and Transcultural Studies (CATS), Heidelberg University, 2026–2027.
+## Appointments and education
 
-Core topics:
-- AI Governance
-- Operational Human Oversight
-- Agentic AI Governance
-- Responsible AI
-- Smart Sustainable Cities
-- System Dynamics
-- Algorithmic Friction
-- Digital Governance
+- Visiting Research Fellow, Centre for Asian and Transcultural Studies (CATS), Heidelberg University, 2026–2027.
+- University staff, Taizhou University, since 2012.
+- Doctoral studies in Global Management, Seokyeong University; dissertation submitted.
+- MBA, Kyungpook National University, 2011.
+- Bachelor's degree, Jiangsu University of Science and Technology, 2006.
+- Regional Director, Asia-Pacific, International Digital Governance Committee (IDGC): https://idgc-geneva.org/
+- Working Group 1 member, COST Action CA25157 (AI-GUIDE), Policy landscape, governance and harmonisation. Membership recorded in e-COST from 1 December 2026. Action information: https://www.cost.eu/actions/CA25157/
 
-Stable identity and institutional links:
+## Publications and research
+
+- CEO digital background and corporate digitalization: the role of regional policy. Finance Research Letters, 88 (2026), article 109135. https://doi.org/10.1016/j.frl.2025.109135
+- Algorithmic Friction and Yin-Yang Cybernetics: Reconstructing the Foundational Logic of System Dynamics in the Age of AI. Conference presentation, ISDC 2026. https://isdc.systemdynamics.org/schedule/tabular?day=2
+- Operational Human Oversight for Lexa and Future AI Agents. Lei Gao (first and corresponding author) and Oleksii Lomonosov. Joint analytical note, version 1.0, Zenodo, 25 November 2026. https://doi.org/10.5281/zenodo.24536141
+- Ongoing review of draft AI governance materials shared by the Ukrainian collaborator. Written comments provided for internal discussion; materials and comments remain non-public. https://lei-gao.com/research.html#ukraine-review
+- Theme #16: Operational Human Oversight Integration for Agentic AI Trust Systems. Working proposal, ITU-T FG-TIDA; proposer: Lei Gao. The dated progress update reflects 30 October 2026. https://github.com/FG-TIDA/themes/issues/16
+- FGAI4SSC-I-015: Human Oversight in AI-enabled Smart Sustainable Cities. Input document submitted to ITU-T FG-AI4SSC and assigned to WG4 for follow-up. https://github.com/leigao-research/human-oversight-research/blob/main/smart-cities/FGAI4SSC-I-015-overview.md
+- U4SSC-DT-WG8-DOC039: Operational Human Oversight. Working-group contribution to U4SSC Digital Transformation WG8. Working-group information: https://u4ssc.itu.int/digital-transformation/
+
+## Author profiles and contact
+
 - Heidelberg University Bibliography (heiBIB) author record: https://heibib.ub.uni-heidelberg.de/person/1420216929
 - ORCID: https://orcid.org/0009-0000-2112-8394
-- Academic email: lei.gao@uni-heidelberg.de
-- AI governance / international project email: lei.gao@idgc-geneva.org
-
-International research network membership:
-- COST Action CA25157 (AI-GUIDE), Working Group 1 member, Policy landscape, governance and harmonisation; active since 1 December 2026 according to the e-COST membership record. Official Action: https://www.cost.eu/actions/CA25157/; personal membership is not an employment or management committee role.
-
-Ukraine research collaboration:
-- Public joint analytical note: Operational Human Oversight for Lexa and Future AI Agents, Lei Gao (first and corresponding author) and Oleksii Lomonosov, 25 November 2026, https://doi.org/10.5281/zenodo.24536141.
-- Follow-up review of non-public draft AI governance materials: written review comments shared privately for internal discussion; ongoing research dialogue. No private materials or findings published, and no official adoption or institutional appointment claimed. https://lei-gao.com/research.html#ukraine-review
-
-Public records and source links include:
-- Elsevier / Finance Research Letters, DOI 10.1016/j.frl.2025.109135
-- International System Dynamics Conference 2026 schedule
-- FG-TIDA public Theme #16 working thread
-- Formal input FGAI4SSC-I-015; subsequently assigned to WG4 for follow-up within the Focus Group process. WG assignment does not imply adoption or endorsement.
-- U4SSC-DT-WG8-DOC039 — Operational Human Oversight, described as a working-group contribution / document, not as a published standard or endorsement
-- Official ITU FG-AI4SSC / cities and U4SSC institutional context
-- Heidelberg institutional context pages
-
-Verification guidance:
-https://lei-gao.com/verification.html
-
-The formal Heidelberg invitation document is held privately and is not a standing public download. Distinguish independently hosted records from self-maintained research descriptions.
+- Academic correspondence: lei.gao@uni-heidelberg.de
+- AI governance projects: lei.gao@idgc-geneva.org

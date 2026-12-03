@@ -1,19 +1,7 @@
-# Lei Gao Public Research Profile
+# Lei Gao — Personal Academic Website
 
-Version 2.0 — 26 September 2026.
+Source for [lei-gao.com](https://lei-gao.com/), hosted with GitHub Pages.
 
-Static GitHub Pages source for https://lei-gao.com/.
+The site contains an academic profile, publications and current research, links to author records, and a Lexa research demonstration. The main pages are available in English, Simplified Chinese and Traditional Chinese. The demonstration is available in English and Simplified Chinese.
 
-## v2.0 changes
-
-- New 2026 professional portrait and Open Graph image
-- Heidelberg University Bibliography (heiBIB) author record
-- ORCID 0009-0000-2112-8394
-- Academic / project email separation
-- FGAI4SSC-I-015 WG4 process update
-- U4SSC-DT-WG8-DOC039 contribution
-- Updated FG-TIDA Theme #16 framing
-- English / Simplified Chinese / Traditional Chinese coverage
-- Updated schema.org identity graph, sitemap and llms.txt
-
-The site deliberately distinguishes independently hosted sources, institutional context, working-group contributions and self-maintained research descriptions.
+The main pages share `site.css`. The interactive demonstration is in `research/lexa-7c42b91e/index.html`.
