@@ -25,6 +25,13 @@ Stable identity and institutional links:
 - Academic email: lei.gao@uni-heidelberg.de
 - AI governance / international project email: lei.gao@idgc-geneva.org
 
+International research network membership:
+- COST Action CA25157 (AI-GUIDE), Working Group 1 member, Policy landscape, governance and harmonisation; active since 1 December 2026 according to the e-COST membership record. Official Action: https://www.cost.eu/actions/CA25157/; personal membership is not an employment or management committee role.
+
+Ukraine research collaboration:
+- Public joint analytical note: Operational Human Oversight for Lexa and Future AI Agents, Lei Gao (first and corresponding author) and Oleksii Lomonosov, 25 November 2026, https://doi.org/10.5281/zenodo.24536141.
+- Follow-up review of non-public draft AI governance materials: written review comments shared privately for internal discussion; ongoing research dialogue. No private materials or findings published, and no official adoption or institutional appointment claimed. https://lei-gao.com/research.html#ukraine-review
+
 Public records and source links include:
 - Elsevier / Finance Research Letters, DOI 10.1016/j.frl.2025.109135
 - International System Dynamics Conference 2026 schedule
