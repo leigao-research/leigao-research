@@ -23,9 +23,12 @@ Lei Gao researches human oversight of AI systems, public-sector AI and autonomou
 - CEO digital background and corporate digitalization: the role of regional policy. Finance Research Letters, 88 (2026), article 109135. https://doi.org/10.1016/j.frl.2025.109135
 - Algorithmic Friction and Yin-Yang Cybernetics: Reconstructing the Foundational Logic of System Dynamics in the Age of AI. Conference presentation, ISDC 2026. https://isdc.systemdynamics.org/schedule/tabular?day=2
 - Operational Human Oversight for Lexa and Future AI Agents. Lei Gao (first and corresponding author) and Oleksii Lomonosov. Joint analytical note, version 1.0, Zenodo, 25 November 2026. https://doi.org/10.5281/zenodo.24536141
+- Interactive human oversight simulation. Test whether a delayed intervention stops a reply in time. https://lei-gao.com/research/lexa-7c42b91e/
 - Ongoing review of draft AI governance materials shared by the Ukrainian collaborator. Written comments provided for internal discussion; materials and comments remain non-public. https://lei-gao.com/research.html#ukraine-review
-- Theme #16: Operational Human Oversight Integration for Agentic AI Trust Systems. Working proposal, ITU-T FG-TIDA; proposer: Lei Gao. The dated progress update reflects 30 October 2026. https://github.com/FG-TIDA/themes/issues/16
+- Theme #16: Operational Human Oversight Integration for Agentic AI Trust Systems. Working proposal, ITU-T FG-TIDA; proposer: Lei Gao. In December 2026, Gao was invited to review three synthetic dispatch records independently. Assessment and related contributions: https://lei-gao.com/research.html#theme16-update
+  Working discussion: https://github.com/FG-TIDA/themes/issues/16
 - FGAI4SSC-I-015: Human Oversight in AI-enabled Smart Sustainable Cities. Input document submitted to ITU-T FG-AI4SSC and assigned to WG4 for follow-up. https://github.com/leigao-research/human-oversight-research/blob/main/smart-cities/FGAI4SSC-I-015-overview.md
+- Guiding Principles and Frameworks for People-Centred Smart Cities in the AI Era. U4SSC, 2026. Lei Gao is listed as a contributor in the acknowledgements (p. iii). https://www.itu.int/dms_pub/itu-t/opb/joint/T-JOINT-U4SSC-2026-29-PDF-E.pdf#page=5
 - U4SSC-DT-WG8-DOC039: Operational Human Oversight. Working-group contribution to U4SSC Digital Transformation WG8. Working-group information: https://u4ssc.itu.int/digital-transformation/
 
 ## Author profiles and contact

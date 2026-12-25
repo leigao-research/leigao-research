@@ -19,3 +19,26 @@
 .work-intro{margin:12px 0 0;max-width:var(--text)}
 .work-intro a{text-decoration:underline;text-underline-offset:.15em}
 .section[id]{scroll-margin-top:4.5rem}
+
+/* Research links and supporting documents */
+.topic-links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.92rem}
+.topic-links a{text-decoration-color:#aec2bb;text-underline-offset:.22em}
+.theme-role a:hover,.topic-links a:hover{text-decoration-color:currentColor}
+.report-links{display:flex;flex-direction:column;gap:5px;align-items:flex-end}
+.report-links a{white-space:nowrap}
+#theme16-update .label span{display:block}
+.theme-note{max-width:var(--text);border-top:1px solid var(--line);font-size:.95rem}
+.theme-note summary{cursor:pointer;color:var(--accent);font-weight:600;padding:11px 0}
+.theme-note summary::marker{font-size:.85em}
+.theme-note summary:hover{text-decoration:underline;text-underline-offset:.18em}
+.theme-papers{list-style:none;margin:0 0 13px;padding:0}
+.theme-papers li{display:grid;grid-template-columns:162px minmax(0,1fr);gap:12px;padding:9px 0;line-height:1.5}
+.theme-papers li span{font-size:.87rem;color:#515d59}
+.theme-archive{padding:4px 0 8px}
+.theme-archive ul{padding-left:22px}
+.theme-archive li{margin:6px 0}
+@media(max-width:900px){#theme16-update .label span{display:inline;margin-left:.65em}.report-links{align-items:start;flex-direction:row;gap:18px}}
+@media(max-width:650px){
+  .theme-papers li{grid-template-columns:1fr;gap:2px}
+  .topic-links{gap:5px 14px}
+}
