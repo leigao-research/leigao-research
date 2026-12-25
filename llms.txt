@@ -20,8 +20,8 @@ Lei Gao researches human oversight of AI systems, public-sector AI and autonomou
 
 ## Publications and research
 
-- CEO digital background and corporate digitalization: the role of regional policy. Finance Research Letters, 88 (2026), article 109135. https://doi.org/10.1016/j.frl.2025.109135
-- Algorithmic Friction and Yin-Yang Cybernetics: Reconstructing the Foundational Logic of System Dynamics in the Age of AI. Conference presentation, ISDC 2026. https://isdc.systemdynamics.org/schedule/tabular?day=2
+- CEO digital background and corporate digitalization: the role of regional policy. Finance Research Letters, 88 (2026), article 109135. https://econpapers.repec.org/article/eeefinlet/v_3a88_3ay_3a2026_3ai_3ac_3as1544612325023840.htm https://www.sciencedirect.com/science/article/abs/pii/S1544612325023840
+- Algorithmic Friction and Yin-Yang Cybernetics: Reconstructing the Foundational Logic of System Dynamics in the Age of AI. Conference presentation, ISDC 2026. https://webportal.systemdynamics.org/sched/tabular.html#:~:text=Algorithmic%20Friction,Lei%20Gao
 - Operational Human Oversight for Lexa and Future AI Agents. Lei Gao (first and corresponding author) and Oleksii Lomonosov. Joint analytical note, version 1.0, Zenodo, 25 November 2026. https://doi.org/10.5281/zenodo.24536141
 - Interactive human oversight simulation. Test whether a delayed intervention stops a reply in time. https://lei-gao.com/research/lexa-7c42b91e/
 - Ongoing review of draft AI governance materials shared by the Ukrainian collaborator. Written comments provided for internal discussion; materials and comments remain non-public. https://lei-gao.com/research.html#ukraine-review
