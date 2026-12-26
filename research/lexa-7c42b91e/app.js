@@ -29,14 +29,14 @@ for(let n of document.querySelectorAll('[data-icon]'))n.innerHTML=icon(n.dataset
 const key='lexa.interaction.study.2';
 let prior={};try{prior=JSON.parse(sessionStorage.getItem(key))||{}}catch{}
 const preferred=params.get('lang')||prior.lang||navigator.language||'en';
-let en=!/^zh(?:-|$)/i.test(preferred),delay=Number.isInteger(prior.delay)&&prior.delay>=0&&prior.delay<=5?prior.delay:3,m=Number.isInteger(prior.m)&&prior.m>=5&&prior.m<=15?prior.m:8,
+let locale=lexaLocale.code(preferred),en=locale==='en',delay=Number.isInteger(prior.delay)&&prior.delay>=0&&prior.delay<=5?prior.delay:3,m=Number.isInteger(prior.m)&&prior.m>=5&&prior.m<=15?prior.m:8,
 choice=[0,1,2,3].includes(prior.choice)?prior.choice:1,order=['unknown','before','after'].includes(prior.order)?prior.order:'unknown',show=prior.show===true,comparing=location.hash==='#compare';
 let playing=false,revealed=4,timer,noticeTimer;
-const t=(cn,eng)=>en?eng:cn;
+const t=(cn,eng)=>en?eng:locale==='zh-Hant'?lexaLocale.convert(cn):cn;
 const at=v=>'09:'+String(v).padStart(2,'0');
 const letter=i=>'ABCD'[i];
-function remember(){try{sessionStorage.setItem(key,JSON.stringify({lang:en?'en':'zh',m,delay,choice,order,show}))}catch{}}
-function research(hash='',test=''){return 'research.html?lang='+(en?'en':'zh')+(test?'&case='+test:'')+hash}
+function remember(){try{sessionStorage.setItem(key,JSON.stringify({lang:locale,m,delay,choice,order,show}))}catch{}}
+function research(hash='',test=''){return 'research.html?lang='+(locale)+(test?'&case='+test:'')+hash}
 function scenario(){return [
  [0,'message',t('居民咨询婚姻登记','A resident asks for guidance'),t('“办理结婚登记，需要准备哪些材料？”','“Which documents do I need to register a marriage?”')],
  [1,'check',t('原答复获批','First reply approved'),t('复核人批准了依据当时要求拟写的材料清单。','A reviewer approves the checklist based on the rules then in force.')],
@@ -111,8 +111,12 @@ function evaluate(i){
  return {title,reason,next,received,recovery,tone,boundary:unknown?uncertain:blocked?onTime:tooLate,effect,icon:unknown?'info':sent?'alert':i===2?'check':'hold',log:log.sort((a,b)=>a[0]-b[0]),rule}
 }
 function localize(){
- document.documentElement.lang=en?'en':'zh-CN';document.title='Lexa · '+t('人工干预，来得及吗？','Can you intervene in time?');
- document.querySelectorAll('[data-zh]').forEach(el=>el.textContent=en?el.dataset.en:el.dataset.zh);
+ document.documentElement.lang=locale==='zh'?'zh-CN':locale;
+ document.querySelectorAll('[data-edition]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.edition===locale)));
+ $('studyLink').href='/research/lexa/'+lexaLocale.edition(locale);
+ $('auditLink').href='/research/oversight-assessment/'+lexaLocale.edition(locale)+'#timing';
+ document.title='Lexa · '+t('人工干预，来得及吗？','Can you intervene in time?');
+ document.querySelectorAll('[data-zh]').forEach(el=>el.textContent=t(el.dataset.zh,el.dataset.en));
  document.querySelectorAll('[data-research]').forEach(el=>el.href=research(el.dataset.research));
  $('options').innerHTML=opts().map(([name],i)=>'<label class="choice"><input type="radio" name="decision" value="'+i+'" '+(choice===i?'checked':'')+'><span class="letter">'+letter(i)+'</span><span>'+name+'</span><span class="radio" aria-hidden="true"></span></label>').join('');
  $('latencies').innerHTML=Array.from({length:6},(_,v)=>'<label><input type="radio" name="latency" value="'+v+'" aria-label="'+v+t(' 分钟',' min')+'" '+(v===delay?'checked':'')+'><span>'+v+'</span></label>').join('');
@@ -206,13 +210,13 @@ $('back').onclick=()=>{show=false;refresh();$('options').querySelector(':checked
 $('reset').onclick=()=>{stop();m=8;delay=3;order='unknown';choice=1;show=false;localize();focusPart('clock')};
 $('replay').onclick=replay;
 $('table').onclick=e=>{const b=e.target.closest('[data-case]');if(!b)return;choice=Number(b.dataset.case);show=true;$('options').querySelectorAll('input')[choice].checked=true;remember();location.hash='story'};
-$('lang').onclick=()=>{en=!en;const url=new URL(location.href);url.searchParams.set('lang',en?'en':'zh');history.replaceState(null,'',url);localize()};
+document.querySelectorAll('[data-edition]').forEach(b=>b.onclick=()=>{locale=b.dataset.edition;en=locale==='en';const url=new URL(location.href);url.searchParams.set('lang',locale);history.replaceState(null,'',url);localize()});
 $('rules').onclick=()=>$('help').showModal();$('close').onclick=()=>$('help').close();
 $('help').onclick=e=>{if(e.target===$('help')){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
 window.addEventListener('hashchange',()=>{stop();comparing=location.hash==='#compare';refresh();if(!comparing&&show)focusPart('outcomes');else if(comparing)focusPart('clock')});
 function simulationRecord(all){
  const hold=all||choice!==0;
- return {schema:'lexa-intervention/2',study:'Lexa · Human oversight in public-service AI',author:'Lei Gao',classification:'HYPOTHETICAL_RESEARCH_SIMULATION',language:en?'en':'zh',scheduledSend:at(10),decisionTime:at(m),delayMinutes:hold?delay:null,sameMinuteOrder:hold&&m+delay===10?order:null,assumptions:rules().map(a=>a[1]),events:scenario().map(([v,,title,text])=>({time:at(v),title,text})),decisions:(all?[0,1,2,3]:[choice]).map(i=>{const {title,reason,next,received,recovery,effect,log,rule}=evaluate(i);return {id:letter(i),...timing(i),decision:opts()[i][0],title,originalDelivery:effect,received,recovery,reason,next,events:log.map(([v,text])=>({time:at(v),text})),relatedSeparateRuleTest:rule}})};
+ return {schema:'lexa-intervention/2',study:'Lexa · Human oversight in public-service AI',author:'Lei Gao',classification:'HYPOTHETICAL_RESEARCH_SIMULATION',language:locale,scheduledSend:at(10),decisionTime:at(m),delayMinutes:hold?delay:null,sameMinuteOrder:hold&&m+delay===10?order:null,assumptions:rules().map(a=>a[1]),events:scenario().map(([v,,title,text])=>({time:at(v),title,text})),decisions:(all?[0,1,2,3]:[choice]).map(i=>{const {title,reason,next,received,recovery,effect,log,rule}=evaluate(i);return {id:letter(i),...timing(i),decision:opts()[i][0],title,originalDelivery:effect,received,recovery,reason,next,events:log.map(([v,text])=>({time:at(v),text})),relatedSeparateRuleTest:rule}})};
 }
 function exportData(all){
  const data=simulationRecord(all);

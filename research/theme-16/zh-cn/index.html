@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>议题 #16 · AI 智能体的人工监督 | 高磊 Lei Gao</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/site.css?v=b5aad2faaf">
+<meta name="description" content="一项操作在队列中等待执行时，原先的批准条件可能已经改变。我提出的方案把触发复核的事件、负责决策的人、可采取的行动和恢复执行所需的证据联系起来。">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="author" content="Lei Gao">
+<meta name="citation_title" content="Operational Human Oversight Integration for Agentic AI Trust Systems">
+<meta name="citation_author" content="Lei Gao">
+<meta name="citation_publication_date" content="2026/08/27">
+<meta name="citation_language" content="en">
+<meta name="DC.identifier" content="https://github.com/FG-TIDA/themes/issues/16">
+<meta name="citation_abstract_html_url" content="https://lei-gao.com/research/theme-16/">
+<meta name="DC.type" content="Working proposal">
+<link rel="canonical" href="https://lei-gao.com/research/theme-16/zh-cn/">
+<link rel="alternate" hreflang="en" href="https://lei-gao.com/research/theme-16/">
+<link rel="alternate" hreflang="zh-CN" href="https://lei-gao.com/research/theme-16/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lei-gao.com/research/theme-16/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://lei-gao.com/research/theme-16/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI 智能体何时应暂停并交由人工复核？">
+<meta property="og:description" content="一项操作在队列中等待执行时，原先的批准条件可能已经改变。我提出的方案把触发复核的事件、负责决策的人、可采取的行动和恢复执行所需的证据联系起来。">
+<meta property="og:url" content="https://lei-gao.com/research/theme-16/zh-cn/">
+<meta property="og:site_name" content="Lei Gao · 高磊">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://lei-gao.com/research/theme-16/zh-cn/#page","url":"https://lei-gao.com/research/theme-16/zh-cn/","inLanguage":"zh-CN","name":"AI 智能体何时应暂停并交由人工复核？","description":"一项操作在队列中等待执行时，原先的批准条件可能已经改变。我提出的方案把触发复核的事件、负责决策的人、可采取的行动和恢复执行所需的证据联系起来。","dateModified":"2026-12-27","mainEntity":{"@type":"CreativeWork","@id":"https://github.com/FG-TIDA/themes/issues/16","name":"Operational Human Oversight Integration for Agentic AI Trust Systems","author":[{"@type":"Person","@id":"https://lei-gao.com/#lei-gao","name":"Lei Gao","alternateName":"高磊","sameAs":"https://orcid.org/0009-0000-2112-8394","url":"https://lei-gao.com/"}],"datePublished":"2026-08-27","inLanguage":"en","url":"https://github.com/FG-TIDA/themes/issues/16","genre":"Working proposal, ITU-T FG-TIDA, Theme 16","sameAs":"https://tida-datatracker.org/doc/fg-tida-themes-theme-operational-human-oversight-integration-for-agentic-ai-trust-systems-47/"},"isPartOf":{"@type":"WebSite","url":"https://lei-gao.com/","name":"Lei Gao · 高磊"}}</script>
+</head><body>
+<div class="topline"></div><header><nav class="nav" aria-label="主导航"><a href="/zh-cn.html" class="brand">高磊 · Lei Gao</a><a href="/zh-cn-research.html" class="desktop">研究</a><a href="/zh-cn-verification.html" class="desktop">学术资料</a><a href="/zh-cn.html#contact" class="desktop">联系</a><a hreflang="en" lang="en" href="/research/theme-16/" class="lang">EN</a><a hreflang="zh-Hant" lang="zh-Hant" href="/research/theme-16/zh-hant/">繁體</a></nav></header>
+<main class="reading"><article>
+<div class="crumb"><a href="/zh-cn-research.html">← 全部研究</a></div>
+<div class="eyebrow">ITU-T FG-TIDA · 第 16 号议题 · 工作提案</div>
+<h1>AI 智能体何时应暂停并交由人工复核？</h1>
+<p class="by"><a href="/zh-cn.html">高磊 Lei Gao</a> (<a href="https://orcid.org/0009-0000-2112-8394">ORCID</a>) · 2026 年 8 月提出</p>
+<p class="abstract">一项操作在队列中等待执行时，原先的批准条件可能已经改变。我提出的方案把触发复核的事件、负责决策的人、可采取的行动和恢复执行所需的证据联系起来。</p>
+<p>我在 ITU-T FG-TIDA 提出第 16 号议题《智能体 AI 信任系统中的操作性人工监督》，随后汇总讨论内容，起草了七项候选要求，供工作组审议。提案仍处于讨论阶段。</p><p><a href="https://tida-datatracker.org/doc/fg-tida-themes-theme-operational-human-oversight-integration-for-agentic-ai-trust-systems-47/">提案人记录</a> · <a href="https://github.com/FG-TIDA/themes/issues/16">公开讨论</a> · <a href="https://github.com/FG-TIDA/themes/issues/16#issuecomment-6410760711">候选要求 HO-R01–R07</a></p><h2 id="authority">批准后，哪些变化需要重新核验？</h2><p>假设公共服务机构批准向一名收件人发送答复，发送前地址发生了变化。即使系统有权向两个地址发送信息，复核人当时也可能只见过第一个地址。复核时首先要查清原批准覆盖了什么。</p><table><thead><tr><th scope="col">决策环节</th><th scope="col">需要核对的证据</th></tr></thead><tbody><tr><th scope="row">触发复核</th><td>对照获批内容与待执行操作，记录版本、收件人或其他条件发生的变化。</td></tr><tr><th scope="row">核对权限</th><td>查明谁可以暂停、修改、拒绝或放行，原复核人无法处理时由谁接手。</td></tr><tr><th scope="row">验证干预</th><td>将决定与执行队列中的生效事件关联起来，检查执行是否已经开始。</td></tr><tr><th scope="row">恢复执行</th><td>重新核验版本、收件人和权限，记录谁批准放行，并核对接收端观察到的结果。</td></tr></tbody></table><h2 id="discussion">相关研究者的贡献</h2><p>候选要求参考了 Olena Pavlenko 的要求矩阵。在有关人工复核交接的讨论中，我们将复核决定、复核实际发生的证据、可用的复核能力及剩余不确定性分开处理。</p><ul><li><a href="https://tida-datatracker.org/doc/fg-tida-contribution-79/">Diana Baker · Before the Architecture</a> 讨论人在什么条件下能够行使权限。</li><li><a href="https://tida-datatracker.org/doc/fg-tida-contribution-98/">Iván Abril Palma · Ecosystem Awareness</a> 记录了议题 #13 与 #16 之间的交接设计。</li></ul>
+<section class="cite" id="cite"><h2>引用原提案</h2>
+<p id="reftext" lang="en">Gao, L. (2026). <cite>Operational Human Oversight Integration for Agentic AI Trust Systems</cite>. ITU-T FG-TIDA, Theme #16. Working proposal. <a href="https://github.com/FG-TIDA/themes/issues/16">github.com/FG-TIDA/themes/issues/16</a></p>
+<div class="citebar"><button type="button" hidden data-done="已复制" data-manual="请复制上方选中的文字">复制引文</button><a href="/research/theme-16/theme-16.bib" download>BibTeX</a><a href="/research/theme-16/theme-16.ris" download>RIS</a><a href="https://lei-gao.com/research/theme-16/zh-cn/" rel="bookmark">本页永久链接</a></div>
+<div class="feedback" role="status"></div></section>
+</article>
+<nav aria-label="相关研究" class="topic-links"><a href="/research/lexa/zh-cn/">Lexa</a><a href="/research/oversight-assessment/zh-cn/">人工监督有效性评估</a><a href="/research/public-ai-audits/zh-cn/">公共部门 AI 审计</a></nav>
+</main>
+<footer><div class="footer"><span>© 2026 Lei Gao / 高磊</span><a href="mailto:lei.gao@uni-heidelberg.de">lei.gao@uni-heidelberg.de</a></div></footer>
+<script src="/research/cite.js" defer></script>
+</body></html>

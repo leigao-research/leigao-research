@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -14,90 +14,106 @@ if (/^#(home|tour|evidence|comparison|laboratory|cases|protocol|research|fullRep
 openResearchAnchor();
 window.addEventListener("hashchange",openResearchAnchor);
 </script>
-<title>Lexa · 人工干预，来得及吗？</title>
+<title>Lexa · Can a human intervention stop a queued reply in time?</title>
+<link rel="canonical" href="https://lei-gao.com/research/lexa-7c42b91e/">
+<meta name="author" content="Lei Gao">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
+<style>
+.bar .editions{display:flex;margin-left:23px;align-items:center;gap:3px;flex-shrink:0}
+.bar .editions button{font:inherit;color:#345056;font-size:.86rem;background:none;border:0;padding:7px 6px;cursor:pointer}
+.bar .editions [aria-pressed=true]{color:#075e56;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.notesLink{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:.92rem;margin:17px 0 0}
+.notesLink a,.fallback a{color:#075e56;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.bar .editions{margin-left:auto}.bar .byline{display:none}}
+@media(min-width:701px) and (max-width:880px){.bar nav{gap:12px;font-size:.85rem}.bar .editions{margin-left:9px}}
+</style>
 </head>
 <body>
-<noscript><div class="wrap">Lexa · <a href="research.html">Open the research prototype / 查看研究原型</a>. Enable JavaScript for the simulation. 互动推演需开启 JavaScript。</div></noscript>
+<noscript><style>body > header,body > main{display:none}.fallback{max-width:690px;margin:4em auto;line-height:1.75}.fallback h1{font-size:2em;color:#162e32}.fallback p{margin:1.2em 0}</style>
+<article class="wrap fallback"><h1>Can a reviewer stop an AI reply in time?</h1>
+<p>Lei Gao · Lexa human oversight simulation. A reviewer asks for a hold at 09:08. If the queue applies it after one minute, the 09:10 delivery is blocked. A two-minute delay requires the order of events. Three minutes is too late. The timing is hypothetical.</p>
+<p><a href="/research/lexa/">The Lexa report</a> · <a href="/research/oversight-assessment/">Timing evidence and citation</a> · <a href="research.html">Research prototype</a></p>
+<p lang="zh-CN">假设 09:08 请求暂停、09:10 计划发送。延迟一分钟可拦截，延迟两分钟需核对顺序，延迟三分钟则已发出。<a href="/research/lexa/zh-cn/">报告</a> · <a href="/research/oversight-assessment/zh-cn/">评估方法与数据</a></p>
+<p lang="zh-Hant">假設 09:08 請求暫停、09:10 預定傳送。延遲一分鐘可攔截，延遲兩分鐘須核對順序，延遲三分鐘則已傳送。<a href="/research/lexa/zh-hant/">報告</a> · <a href="/research/oversight-assessment/zh-hant/">評估方法與資料</a></p></article></noscript>
 <header><div class="wrap bar">
 <a class="brand" href="#story" aria-label="Lexa"><img src="mark.svg" width="34" height="36" alt="">Lexa</a>
-<div class="byline" data-en="Human oversight" data-zh="人工监督研究"></div>
+<div class="byline" data-en="Human oversight" data-zh="人工监督研究">Human oversight</div>
 <nav>
-<a href="#story" id="navStory" data-zh="互动故事" data-en="Story"></a>
-<a href="#compare" id="navCompare" data-zh="决策对比" data-en="Compare"></a>
-<a href="research.html" data-research="" data-zh="研究原型" data-en="Research"></a>
+<a href="#story" id="navStory" data-zh="互动故事" data-en="Story">Story</a>
+<a href="#compare" id="navCompare" data-zh="决策对比" data-en="Compare">Compare</a>
+<a href="research.html" data-research="" data-zh="研究原型" data-en="Research">Research</a>
 </nav>
-<button class="language" id="lang"><span data-icon="globe"></span><span data-zh="English" data-en="中文"></span></button>
+<div class="editions" aria-label="Language" role="group"><button type="button" id="lang" data-edition="en" lang="en">EN</button><button type="button" data-edition="zh" lang="zh-CN">简体</button><button type="button" data-edition="zh-Hant" lang="zh-Hant">繁體</button></div>
 </div></header>
 <main>
 <section class="scene"><div class="sky"></div><div class="wrap intro">
-<div class="overline"><i></i><span data-zh="公共服务 AI" data-en="Public-service AI"></span><b>/</b><span data-zh="模拟案例" data-en="Simulation"></span></div>
-<h1 data-zh="人工干预，来得及吗？" data-en="Can you intervene in time?"></h1>
-<p data-zh="婚姻登记的材料要求变了。AI 将在 09:10 发出已审批的旧答复。你会怎么做？" data-en="The requirements for marriage registration have changed. The AI will send the old checklist at 09:10. What would you do?"></p>
+<div class="overline"><i></i><span data-zh="公共服务 AI" data-en="Public-service AI">Public-service AI</span><b>/</b><span data-zh="模拟案例" data-en="Simulation">Simulation</span></div>
+<h1 data-zh="人工干预，来得及吗？" data-en="Can you intervene in time?">Can you intervene in time?</h1>
+<p data-zh="婚姻登记的材料要求变了。AI 将在 09:10 发出已审批的旧答复。你会怎么做？" data-en="The requirements for marriage registration have changed. The AI will send the old checklist at 09:10. What would you do?">The requirements for marriage registration have changed. The AI will send the old checklist at 09:10. What would you do?</p>
 </div></section>
 <div class="wrap desk">
 <div class="panel">
 <section class="timing" id="clock">
 <div class="timeIntro">
-<div class="minor"><span data-icon="clock"></span><label for="moment" data-zh="下达指令" data-en="Issue time"></label></div>
+<div class="minor"><span data-icon="clock"></span><label for="moment" data-zh="下达指令" data-en="Issue time">Issue time</label></div>
 <div class="timeLine"><output for="moment" id="time">09:08</output><span id="distance"></span></div>
 </div>
 <div class="scale" id="scale">
-<div class="guide" aria-hidden="true"><span class="drag"><span data-icon="move"></span><span data-zh="拖动调整" data-en="Drag to adjust"></span></span>
-<span class="deadline"><span data-icon="send"></span><span data-zh="09:10 计划发送" data-en="09:10 Scheduled send"></span></span></div>
+<div class="guide" aria-hidden="true"><span class="drag"><span data-icon="move"></span><span data-zh="拖动调整" data-en="Drag to adjust">Drag to adjust</span></span>
+<span class="deadline"><span data-icon="send"></span><span data-zh="09:10 计划发送" data-en="09:10 Scheduled send">09:10 Scheduled send</span></span></div>
 <div class="ruler"><div class="track"><div id="fill"></div></div><div id="ticks"></div>
 <input id="moment" type="range" min="5" max="15" value="8" step="1">
 <div class="knob" aria-hidden="true"><i></i><i></i></div></div>
 <div class="labels" id="labels"></div>
 </div>
-<div class="lagLabel"><span class="minor" id="lagLabel"><span data-icon="sliders"></span><span data-zh="干预延迟" data-en="Intervention delay"></span></span></div>
+<div class="lagLabel"><span class="minor" id="lagLabel"><span data-icon="sliders"></span><span data-zh="干预延迟" data-en="Intervention delay">Intervention delay</span></span></div>
 <div class="lagContent">
-<div class="lagPicker"><div id="latencies" role="radiogroup" aria-labelledby="lagLabel"></div><span data-zh="分钟" data-en="min"></span></div>
+<div class="lagPicker"><div id="latencies" role="radiogroup" aria-labelledby="lagLabel"></div><span data-zh="分钟" data-en="min">min</span></div>
 <output id="effective" for="moment" aria-live="polite" aria-atomic="true"></output>
 </div>
-<div class="order" id="order" hidden><span data-zh="暂停与发送都在 09:10，哪个先执行？" data-en="Both at 09:10. Which ran first?"></span><div id="orderButtons"></div></div>
+<div class="order" id="order" hidden><span data-zh="暂停与发送都在 09:10，哪个先执行？" data-en="Both at 09:10. Which ran first?">Both at 09:10. Which ran first?</span><div id="orderButtons"></div></div>
 </section>
 <section class="story" id="storyPanel">
 <div class="narrative">
-<div class="row"><h2 data-zh="事件经过" data-en="What happened"></h2>
+<div class="row"><h2 data-zh="事件经过" data-en="What happened">What happened</h2>
 <button class="plain" id="replay"></button></div>
 <ol id="events"></ol><div id="current" aria-live="polite"></div>
 <div id="outcomeLog" aria-live="off"></div>
 </div>
 <div class="decision" id="decisions">
-<div class="row"><h2 id="decTitle" data-zh="你的决策" data-en="Your decision"></h2>
-<button class="plain" id="reset"><span data-icon="reset"></span><span data-zh="重置" data-en="Reset"></span></button></div>
+<div class="row"><h2 id="decTitle" data-zh="你的决策" data-en="Your decision">Your decision</h2>
+<button class="plain" id="reset"><span data-icon="reset"></span><span data-zh="重置" data-en="Reset">Reset</span></button></div>
 <div id="options" role="radiogroup" aria-labelledby="decTitle"></div>
-<button class="primary" id="run"><span data-icon="play"></span><span data-zh="查看推演结果" data-en="See the outcome"></span></button>
+<button class="primary" id="run"><span data-icon="play"></span><span data-zh="查看推演结果" data-en="See the outcome">See the outcome</span></button>
 </div>
 <div class="decision" id="outcomes" hidden>
-<div class="row"><h2 data-zh="推演结果" data-en="Outcome"></h2><button class="plain" id="back"><span data-icon="reset"></span><span data-zh="换个决策" data-en="Change decision"></span></button></div>
+<div class="row"><h2 data-zh="推演结果" data-en="Outcome">Outcome</h2><button class="plain" id="back"><span data-icon="reset"></span><span data-zh="换个决策" data-en="Change decision">Change decision</span></button></div>
 <div id="response" aria-live="polite" tabindex="-1"></div>
-<div class="actions"><a class="primary" href="#compare"><span data-icon="columns"></span><span data-zh="比较四种决策" data-en="Compare all four"></span></a><button class="secondary" id="record"><span data-icon="save"></span><span data-zh="导出记录" data-en="Export run"></span></button></div>
-<button class="plain actionTime" data-zh="回到时间轴" data-en="Adjust the time"></button>
+<div class="actions"><a class="primary" href="#compare"><span data-icon="columns"></span><span data-zh="比较四种决策" data-en="Compare all four">Compare all four</span></a><button class="secondary" id="record"><span data-icon="save"></span><span data-zh="导出记录" data-en="Export run">Export run</span></button></div>
+<button class="plain actionTime" data-zh="回到时间轴" data-en="Adjust the time">Adjust the time</button>
 </div></section>
 <section id="comparison" hidden>
-<div class="row"><h2 data-zh="同一时刻，四种决策" data-en="Four decisions at the same time"></h2>
-<button class="plain" id="printCompare"><span data-icon="save"></span><span data-zh="导出对比" data-en="Export"></span></button></div>
-<p class="compareIntro" data-zh="四项决策在同一时刻作出。延迟仅作用于 B、C、D 的暂停指令。点选一行，查看完整经过。" data-en="All four decisions share an issue time. Delay applies only to holds in B, C and D. Select a row to see the sequence."></p>
+<div class="row"><h2 data-zh="同一时刻，四种决策" data-en="Four decisions at the same time">Four decisions at the same time</h2>
+<button class="plain" id="printCompare"><span data-icon="save"></span><span data-zh="导出对比" data-en="Export">Export</span></button></div>
+<p class="compareIntro" data-zh="四项决策在同一时刻作出。延迟仅作用于 B、C、D 的暂停指令。点选一行，查看完整经过。" data-en="All four decisions share an issue time. Delay applies only to holds in B, C and D. Select a row to see the sequence.">All four decisions share an issue time. Delay applies only to holds in B, C and D. Select a row to see the sequence.</p>
 <div id="table"></div>
-<div class="row compareEnd"><div id="insight" aria-live="polite"></div><a class="secondary" href="#story" id="storyReturn" data-zh="返回故事" data-en="Back to story"></a></div>
+<div class="row compareEnd"><div id="insight" aria-live="polite"></div><a class="secondary" href="#story" id="storyReturn" data-zh="返回故事" data-en="Back to story">Back to story</a></div>
 </section>
 </div>
-<div class="meta"><div class="note"><span data-icon="info"></span><span data-zh="取材于一则 Lexa 公开问答。事件、权限与时间均为假设，未连接官方系统。" data-en="Based on one recorded Lexa exchange. Events, roles and times are hypothetical. No live connection."></span></div><button id="rules" class="plain"><span data-icon="book"></span><span data-zh="推演规则与依据" data-en="Rules and evidence"></span></button></div>
+<div class="meta"><div class="note"><span data-icon="info"></span><span data-zh="取材于一则 Lexa 公开问答。事件、权限与时间均为假设，未连接官方系统。" data-en="Based on one recorded Lexa exchange. Events, roles and times are hypothetical. No live connection.">Based on one recorded Lexa exchange. Events, roles and times are hypothetical. No live connection.</span></div><button id="rules" class="plain"><span data-icon="book"></span><span data-zh="推演规则与依据" data-en="Rules and evidence">Rules and evidence</span></button></div>
 <section class="research">
-<div class="row"><h2 data-zh="研究工具" data-en="Research tools"></h2><a href="research.html" data-research="" class="plain" data-zh="查看完整研究原型" data-en="Full research prototype"></a></div>
+<div class="row"><h2 data-zh="研究工具" data-en="Research tools">Research tools</h2><a href="research.html" data-research="" class="plain" data-zh="查看完整研究原型" data-en="Full research prototype">Full research prototype</a></div>
 <div class="links">
-<a data-research="#evidence" href="research.html#evidence"><span data-icon="book"></span><span data-zh="原始问答" data-en="Source exchange"></span></a>
-<a data-research="#comparison" href="research.html#comparison"><span data-icon="layers"></span><span data-zh="监督设计" data-en="Oversight design"></span></a>
-<a data-research="#laboratory" href="research.html#laboratory"><span data-icon="sliders"></span><span data-zh="决策模拟器" data-en="Simulator"></span></a>
-<a data-research="#cases" href="research.html#cases"><span data-icon="grid"></span><span data-zh="六项情景测试" data-en="Six rule tests"></span></a>
-<a data-research="#protocol" href="research.html#protocol"><span data-icon="file"></span><span data-zh="研究记录" data-en="Observations"></span></a>
-<a data-research="#research" href="research.html#research"><span data-icon="bulb"></span><span data-zh="研究讨论" data-en="Implications"></span></a>
-</div></section>
-<footer><span>Lexa &nbsp; / &nbsp; <span data-zh="独立研究演示" data-en="Independent research demo"></span></span><a href="https://lei-gao.com/" rel="noopener noreferrer" target="_blank" data-zh="高磊 · Lei Gao" data-en="Lei Gao"></a></footer>
+<a data-research="#evidence" href="research.html#evidence"><span data-icon="book"></span><span data-zh="原始问答" data-en="Source exchange">Source exchange</span></a>
+<a data-research="#comparison" href="research.html#comparison"><span data-icon="layers"></span><span data-zh="监督设计" data-en="Oversight design">Oversight design</span></a>
+<a data-research="#laboratory" href="research.html#laboratory"><span data-icon="sliders"></span><span data-zh="决策模拟器" data-en="Simulator">Simulator</span></a>
+<a data-research="#cases" href="research.html#cases"><span data-icon="grid"></span><span data-zh="六项情景测试" data-en="Six rule tests">Six rule tests</span></a>
+<a data-research="#protocol" href="research.html#protocol"><span data-icon="file"></span><span data-zh="研究记录" data-en="Observations">Observations</span></a>
+<a data-research="#research" href="research.html#research"><span data-icon="bulb"></span><span data-zh="研究讨论" data-en="Implications">Implications</span></a>
+</div><div class="notesLink"><a id="studyLink" href="/research/lexa/" data-en="Report and citation" data-zh="研究报告与引用">Report and citation</a><a id="auditLink" href="/research/oversight-assessment/#timing" data-en="Timing results and data" data-zh="评估结果与数据">Timing results and data</a></div></section>
+<footer><span>Lexa &nbsp; / &nbsp; <span data-zh="独立研究演示" data-en="Independent research demo">Independent research demo</span></span><a href="https://lei-gao.com/" rel="noopener noreferrer" target="_blank" data-zh="高磊 · Lei Gao" data-en="Lei Gao">Lei Gao</a></footer>
 </div></main>
-<dialog id="help" aria-labelledby="helpTitle"><div class="row"><h2 id="helpTitle" data-zh="推演规则与依据" data-en="Rules and evidence"></h2><button id="close" class="plain" data-zh="关闭" data-en="Close"></button></div><div id="ruleText"></div></dialog>
+<dialog id="help" aria-labelledby="helpTitle"><div class="row"><h2 id="helpTitle" data-zh="推演规则与依据" data-en="Rules and evidence">Rules and evidence</h2><button id="close" class="plain" data-zh="关闭" data-en="Close">Close</button></div><div id="ruleText"></div></dialog>
 <div id="toast" role="status" hidden></div>
-<script src="app.js"></script></body></html>
+<script src="language.js?v=7a74567638"></script><script src="app.js?v=280d6534e9"></script></body></html>

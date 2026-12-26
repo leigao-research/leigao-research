@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lexa · 公共服务中的人工监督 | 高磊 Lei Gao</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/site.css?v=b5aad2faaf">
+<meta name="description" content="公共服务助手可以向居民推荐一个办事机构，但该机构能否解决问题，仍需核实。我们研究了乌克兰司法部信息助手 Lexa 的转介情况，并讨论未来由 AI 智能体发送正式答复时，审批应如何进行。">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="author" content="Lei Gao">
+<meta name="citation_title" content="Operational Human Oversight for Lexa and Future AI Agents">
+<meta name="citation_author" content="Lei Gao">
+<meta name="author" content="Oleksii Lomonosov">
+<meta name="citation_author" content="Oleksii Lomonosov">
+<meta name="citation_doi" content="10.5281/zenodo.24536141">
+<meta name="citation_publisher" content="Zenodo">
+<meta name="citation_publication_date" content="2026/11/25">
+<meta name="citation_language" content="en">
+<meta name="DC.identifier" content="https://doi.org/10.5281/zenodo.24536141">
+<meta name="citation_abstract_html_url" content="https://lei-gao.com/research/lexa/">
+<meta name="DC.type" content="Report">
+<link rel="canonical" href="https://lei-gao.com/research/lexa/zh-cn/">
+<link rel="alternate" hreflang="en" href="https://lei-gao.com/research/lexa/">
+<link rel="alternate" hreflang="zh-CN" href="https://lei-gao.com/research/lexa/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lei-gao.com/research/lexa/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://lei-gao.com/research/lexa/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lexa 与未来 AI 智能体的人工监督">
+<meta property="og:description" content="公共服务助手可以向居民推荐一个办事机构，但该机构能否解决问题，仍需核实。我们研究了乌克兰司法部信息助手 Lexa 的转介情况，并讨论未来由 AI 智能体发送正式答复时，审批应如何进行。">
+<meta property="og:url" content="https://lei-gao.com/research/lexa/zh-cn/">
+<meta property="og:site_name" content="Lei Gao · 高磊">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://lei-gao.com/research/lexa/zh-cn/#page","url":"https://lei-gao.com/research/lexa/zh-cn/","inLanguage":"zh-CN","name":"Lexa 与未来 AI 智能体的人工监督","description":"公共服务助手可以向居民推荐一个办事机构，但该机构能否解决问题，仍需核实。我们研究了乌克兰司法部信息助手 Lexa 的转介情况，并讨论未来由 AI 智能体发送正式答复时，审批应如何进行。","dateModified":"2026-12-27","mainEntity":{"@type":"Report","@id":"https://doi.org/10.5281/zenodo.24536141","name":"Operational Human Oversight for Lexa and Future AI Agents","author":[{"@type":"Person","@id":"https://lei-gao.com/#lei-gao","name":"Lei Gao","alternateName":"高磊","sameAs":"https://orcid.org/0009-0000-2112-8394","url":"https://lei-gao.com/"},{"@type":"Person","name":"Oleksii Lomonosov"}],"datePublished":"2026-11-25","inLanguage":"en","url":"https://doi.org/10.5281/zenodo.24536141","genre":"Joint analytical note, version 1.0","identifier":"doi:10.5281/zenodo.24536141","version":"1.0","publisher":{"@type":"Organization","name":"Zenodo"}},"isPartOf":{"@type":"WebSite","url":"https://lei-gao.com/","name":"Lei Gao · 高磊"}}</script>
+</head><body>
+<div class="topline"></div><header><nav class="nav" aria-label="主导航"><a href="/zh-cn.html" class="brand">高磊 · Lei Gao</a><a href="/zh-cn-research.html" class="desktop">研究</a><a href="/zh-cn-verification.html" class="desktop">学术资料</a><a href="/zh-cn.html#contact" class="desktop">联系</a><a hreflang="en" lang="en" href="/research/lexa/" class="lang">EN</a><a hreflang="zh-Hant" lang="zh-Hant" href="/research/lexa/zh-hant/">繁體</a></nav></header>
+<main class="reading"><article>
+<div class="crumb"><a href="/zh-cn-research.html">← 全部研究</a></div>
+<div class="eyebrow">联合分析报告 · 乌克兰</div>
+<h1>Lexa 与未来 AI 智能体的人工监督</h1>
+<p class="by"><a href="/zh-cn.html">高磊 Lei Gao</a> (<a href="https://orcid.org/0009-0000-2112-8394">ORCID</a>) &amp; Oleksii Lomonosov · 2026 年 11 月 25 日 · 1.0 版</p>
+<p class="abstract">公共服务助手可以向居民推荐一个办事机构，但该机构能否解决问题，仍需核实。我们研究了乌克兰司法部信息助手 Lexa 的转介情况，并讨论未来由 AI 智能体发送正式答复时，审批应如何进行。</p>
+<p><a href="https://doi.org/10.5281/zenodo.24536141">阅读公开报告</a> · <a href="https://zenodo.org/records/24536141">Zenodo 记录</a></p><h2 id="evidence">材料能说明什么？</h2><p>项目实践人员提供了一份涵盖 1,112 次对话的试点汇总，其中描述了两个匿名案例。一例涉及如何向民事登记机构提交建议，另一例涉及如何核实一项付款要求的来源。助手给出的信息不足以解决这两个问题。</p><p>在另一次独立测试中，研究者通过公开服务界面连续提出了 30 个问题，全部在同一次对话中完成。Lexa 承认自己不了解部分当地办事安排，并多次建议联系免费法律援助机构。这些观察提示我们核验转介去向。仅凭汇总材料，无法估计全部 1,112 次对话中的转介失败率。</p><h2 id="approval">一次审批的适用范围</h2><p>对于未来能够直接发送答复的智能体，我们建议把批准限定在具体的答复版本和收件人上。任一项变化，都应暂停发送并重新审批。记录应能核对复核人看到的版本和最后发出的版本。</p><h2 id="simulation">独立模拟</h2><p>高磊将一则有关婚姻登记的公开问答改编为干预时机模拟。情景假设办事要求在审批后发生变化。时限、人员分工和队列规则均为模拟设定，演示与实际服务系统没有连接。</p><p><a href="/research/lexa-7c42b91e/?lang=zh">进入互动模拟</a> · <a href="/research/oversight-assessment/zh-cn/">查看干预时机评估</a> · <a href="/research/lexa-7c42b91e/research.html?lang=zh#evidence">问答原文</a></p>
+<section class="cite" id="cite"><h2>引用原报告</h2>
+<p id="reftext" lang="en">Gao, L., &amp; Lomonosov, O. (2026). <cite>Operational Human Oversight for Lexa and Future AI Agents</cite> (Version 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.24536141">https://doi.org/10.5281/zenodo.24536141</a></p>
+<div class="citebar"><button type="button" hidden data-done="已复制" data-manual="请复制上方选中的文字">复制引文</button><a href="/research/lexa/lexa.bib" download>BibTeX</a><a href="/research/lexa/lexa.ris" download>RIS</a><a href="https://lei-gao.com/research/lexa/zh-cn/" rel="bookmark">本页永久链接</a></div>
+<div class="feedback" role="status"></div></section>
+</article>
+<nav aria-label="相关研究" class="topic-links"><a href="/research/theme-16/zh-cn/">议题 #16</a><a href="/research/oversight-assessment/zh-cn/">人工监督有效性评估</a><a href="/research/public-ai-audits/zh-cn/">公共部门 AI 审计</a></nav>
+</main>
+<footer><div class="footer"><span>© 2026 Lei Gao / 高磊</span><a href="mailto:lei.gao@uni-heidelberg.de">lei.gao@uni-heidelberg.de</a></div></footer>
+<script src="/research/cite.js" defer></script>
+</body></html>

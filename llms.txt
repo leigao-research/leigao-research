@@ -8,6 +8,14 @@ Traditional Chinese: https://lei-gao.com/zh-hant.html
 
 Lei Gao researches human oversight of AI systems, public-sector AI and autonomous agents.
 
+## Research pages and citations
+
+- Operational Human Oversight Integration for Agentic AI Trust Systems (Working proposal, ITU-T FG-TIDA, Theme 16). https://lei-gao.com/research/theme-16/
+- Operational Human Oversight for Lexa and Future AI Agents (Joint analytical note, version 1.0). https://lei-gao.com/research/lexa/
+- Assessing human oversight effectiveness in AI agents (Methods note, Lei Gao). https://lei-gao.com/research/oversight-assessment/
+- What happens after an AI audit recommendation is closed? (Research note, Lei Gao). https://lei-gao.com/research/public-ai-audits/
+- Lexa queue simulation, 66 timing checks (synthetic). https://lei-gao.com/research/oversight-assessment/timing.csv
+
 ## Appointments and education
 
 - Visiting Research Fellow, Centre for Asian and Transcultural Studies (CATS), Heidelberg University, 2026–2027.

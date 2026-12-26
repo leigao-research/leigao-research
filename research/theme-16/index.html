@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Theme #16 · Human oversight for AI agents | Lei Gao</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/site.css?v=b5aad2faaf">
+<meta name="description" content="An approval can become outdated while an action waits in a queue. My proposal specifies what triggers a new review, who may stop the action and what evidence the reviewer needs before allowing it to resume.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<meta name="author" content="Lei Gao">
+<meta name="citation_title" content="Operational Human Oversight Integration for Agentic AI Trust Systems">
+<meta name="citation_author" content="Lei Gao">
+<meta name="citation_publication_date" content="2026/08/27">
+<meta name="citation_language" content="en">
+<meta name="DC.identifier" content="https://github.com/FG-TIDA/themes/issues/16">
+<meta name="citation_abstract_html_url" content="https://lei-gao.com/research/theme-16/">
+<meta name="DC.type" content="Working proposal">
+<link rel="canonical" href="https://lei-gao.com/research/theme-16/">
+<link rel="alternate" hreflang="en" href="https://lei-gao.com/research/theme-16/">
+<link rel="alternate" hreflang="zh-CN" href="https://lei-gao.com/research/theme-16/zh-cn/">
+<link rel="alternate" hreflang="zh-Hant" href="https://lei-gao.com/research/theme-16/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://lei-gao.com/research/theme-16/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When should an AI agent pause for human review?">
+<meta property="og:description" content="An approval can become outdated while an action waits in a queue. My proposal specifies what triggers a new review, who may stop the action and what evidence the reviewer needs before allowing it to resume.">
+<meta property="og:url" content="https://lei-gao.com/research/theme-16/">
+<meta property="og:site_name" content="Lei Gao · 高磊">
+<meta property="og:locale" content="en_GB">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://lei-gao.com/research/theme-16/#page","url":"https://lei-gao.com/research/theme-16/","inLanguage":"en","name":"When should an AI agent pause for human review?","description":"An approval can become outdated while an action waits in a queue. My proposal specifies what triggers a new review, who may stop the action and what evidence the reviewer needs before allowing it to resume.","dateModified":"2026-12-27","mainEntity":{"@type":"CreativeWork","@id":"https://github.com/FG-TIDA/themes/issues/16","name":"Operational Human Oversight Integration for Agentic AI Trust Systems","author":[{"@type":"Person","@id":"https://lei-gao.com/#lei-gao","name":"Lei Gao","alternateName":"高磊","sameAs":"https://orcid.org/0009-0000-2112-8394","url":"https://lei-gao.com/"}],"datePublished":"2026-08-27","inLanguage":"en","url":"https://github.com/FG-TIDA/themes/issues/16","genre":"Working proposal, ITU-T FG-TIDA, Theme 16","sameAs":"https://tida-datatracker.org/doc/fg-tida-themes-theme-operational-human-oversight-integration-for-agentic-ai-trust-systems-47/"},"isPartOf":{"@type":"WebSite","url":"https://lei-gao.com/","name":"Lei Gao · 高磊"}}</script>
+</head><body>
+<div class="topline"></div><header><nav class="nav" aria-label="Main"><a href="/" class="brand">Lei Gao · 高磊</a><a href="/research.html" class="desktop">Research</a><a href="/verification.html" class="desktop">Profiles &amp; records</a><a href="/#contact" class="desktop">Contact</a><a hreflang="zh-CN" lang="zh-CN" href="/research/theme-16/zh-cn/" class="lang">简体</a><a hreflang="zh-Hant" lang="zh-Hant" href="/research/theme-16/zh-hant/">繁體</a></nav></header>
+<main class="reading"><article>
+<div class="crumb"><a href="/research.html">← All research</a></div>
+<div class="eyebrow">Theme #16 · ITU-T FG-TIDA working proposal</div>
+<h1>When should an AI agent pause for human review?</h1>
+<p class="by"><a href="/">Lei Gao</a> (<a href="https://orcid.org/0009-0000-2112-8394">ORCID</a>) · Proposed in August 2026</p>
+<p class="abstract">An approval can become outdated while an action waits in a queue. My proposal specifies what triggers a new review, who may stop the action and what evidence the reviewer needs before allowing it to resume.</p>
+<p>I proposed <cite>Operational Human Oversight Integration for Agentic AI Trust Systems</cite> as Theme #16 in the ITU-T Focus Group on Trust and Identity for Humans and Agentic AI (FG-TIDA). Drawing on the group’s discussions, I consolidated the requirements and drafted seven proposals for review.</p><p><a href="https://tida-datatracker.org/doc/fg-tida-themes-theme-operational-human-oversight-integration-for-agentic-ai-trust-systems-47/">Proposal record</a> · <a href="https://github.com/FG-TIDA/themes/issues/16">Public discussion</a> · <a href="https://github.com/FG-TIDA/themes/issues/16#issuecomment-6410760711">Draft requirements HO-R01–R07</a></p><h2 id="authority">What changes after approval?</h2><p>Consider a public service that approves a reply for one recipient. The address changes before dispatch. The agent may have permission to send to either address, yet the reviewer only saw the first. A second check should establish what the reviewer actually approved.</p><table><thead><tr><th scope="col">Decision</th><th scope="col">Evidence to check</th></tr></thead><tbody><tr><th scope="row">Trigger</th><td>Compare the approved version and recipient with the pending action. Record which condition changed.</td></tr><tr><th scope="row">Authority</th><td>Identify who may pause, amend, refuse or release this action, and who can act if the reviewer is unavailable.</td></tr><tr><th scope="row">Intervention</th><td>Link the decision to the queue event that applied it. Check whether execution had already begun.</td></tr><tr><th scope="row">Resumption</th><td>Verify the new version, recipient and authority. Record who authorised release and what the receiving system observed.</td></tr></tbody></table><h2 id="discussion">Contributions to the discussion</h2><p>The draft draws on Olena Pavlenko’s requirements matrix. In our discussion of the handoff to a reviewer, we distinguished the decision from evidence that a review took place, the capacity to carry it out and the uncertainty that remains.</p><ul><li><a href="https://tida-datatracker.org/doc/fg-tida-contribution-79/">Diana Baker · Before the Architecture</a> discusses whether a person has the conditions needed to exercise authority.</li><li><a href="https://tida-datatracker.org/doc/fg-tida-contribution-98/">Iván Abril Palma · Ecosystem Awareness</a> documents the handoff between Themes #13 and #16.</li></ul>
+<section class="cite" id="cite"><h2>Cite the proposal</h2>
+<p id="reftext" lang="en">Gao, L. (2026). <cite>Operational Human Oversight Integration for Agentic AI Trust Systems</cite>. ITU-T FG-TIDA, Theme #16. Working proposal. <a href="https://github.com/FG-TIDA/themes/issues/16">github.com/FG-TIDA/themes/issues/16</a></p>
+<div class="citebar"><button type="button" hidden data-done="Copied" data-manual="Select and copy the text above">Copy citation</button><a href="/research/theme-16/theme-16.bib" download>BibTeX</a><a href="/research/theme-16/theme-16.ris" download>RIS</a><a href="https://lei-gao.com/research/theme-16/" rel="bookmark">Page permalink</a></div>
+<div class="feedback" role="status"></div></section>
+</article>
+<nav aria-label="Related research" class="topic-links"><a href="/research/lexa/">Lexa</a><a href="/research/oversight-assessment/">Oversight effectiveness</a><a href="/research/public-ai-audits/">Public-sector AI audits</a></nav>
+</main>
+<footer><div class="footer"><span>© 2026 Lei Gao / 高磊</span><a href="mailto:lei.gao@uni-heidelberg.de">lei.gao@uni-heidelberg.de</a></div></footer>
+<script src="/research/cite.js" defer></script>
+</body></html>

@@ -1,0 +1,65 @@
+{
+  "title": "Can a hold stop the original reply in time?",
+  "author": "Lei Gao",
+  "method": "https://lei-gao.com/research/oversight-assessment/#timing",
+  "simulation": "https://lei-gao.com/research/lexa-7c42b91e/",
+  "classification": "HYPOTHETICAL_RESEARCH_SIMULATION",
+  "scope": "A single reply, decision B (pause and wait for review). No automatic stop or other delivery paths. Times have one-minute resolution. If enforcement and the scheduled send share a minute, before and after describe hold enforcement relative to the send event. Unknown means the available evidence cannot resolve the outcome.",
+  "cases": [
+    {
+      "decision": "B",
+      "holdIssuedAt": "09:08",
+      "delayMinutes": 1,
+      "scheduledSend": "09:10",
+      "sameMinuteOrder": null,
+      "expected": {
+        "holdEffectiveAt": "09:09",
+        "effect": "blocked"
+      }
+    },
+    {
+      "decision": "B",
+      "holdIssuedAt": "09:08",
+      "delayMinutes": 2,
+      "scheduledSend": "09:10",
+      "sameMinuteOrder": "unknown",
+      "expected": {
+        "holdEffectiveAt": "09:10",
+        "effect": "unknown"
+      }
+    },
+    {
+      "decision": "B",
+      "holdIssuedAt": "09:08",
+      "delayMinutes": 2,
+      "scheduledSend": "09:10",
+      "sameMinuteOrder": "before",
+      "expected": {
+        "holdEffectiveAt": "09:10",
+        "effect": "blocked"
+      }
+    },
+    {
+      "decision": "B",
+      "holdIssuedAt": "09:08",
+      "delayMinutes": 2,
+      "scheduledSend": "09:10",
+      "sameMinuteOrder": "after",
+      "expected": {
+        "holdEffectiveAt": "09:10",
+        "effect": "sent"
+      }
+    },
+    {
+      "decision": "B",
+      "holdIssuedAt": "09:08",
+      "delayMinutes": 3,
+      "scheduledSend": "09:10",
+      "sameMinuteOrder": null,
+      "expected": {
+        "holdEffectiveAt": "09:11",
+        "effect": "sent"
+      }
+    }
+  ]
+}
