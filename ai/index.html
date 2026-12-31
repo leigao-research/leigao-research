@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-wa3Bh0zh9FxFB6UCAufmIN4MbcLviUOgm9B/UsOZPYs='; style-src 'unsafe-inline'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>研究工作台 · Lei Gao AI</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect width='32' height='32' rx='6' fill='%23124e41'/%3E%3Cpath d='M9 7v18h14' fill='none' stroke='white' stroke-width='3'/%3E%3Ccircle cx='22' cy='10' r='3' fill='%23eed08b'/%3E%3C/svg%3E">
+<style>
+:root{--ink:#182d29;--green:#125746;--dim:#566a64;--line:#d8e2dc;--mist:#f3f7f4;--warn:#b2222b;color-scheme:light;font:16px/1.63 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fdfefc}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}body{min-height:100vh}button,textarea,input,select{font:inherit;color:inherit}button,select,input,textarea,.button{border:1px solid #b8c8c1;background:white;padding:8px 15px;border-radius:6px}button,a,.button,summary,select{cursor:pointer}a,.link{color:var(--green);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}button:hover,.button:hover{background:var(--mist);border-color:var(--green)}button:disabled{cursor:wait;opacity:.65}.primary{background:var(--green);border-color:var(--green);color:white;font-weight:600}.primary:hover{background:#0c4034}.button{text-decoration:none;display:inline-block}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #388b76;outline-offset:3px}
+[hidden]{display:none!important}.wrap{width:min(1160px,91vw);margin:auto}header,.bar,.flex,.rowHead,.brand,.links,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header,.bar,.rowHead{justify-content:space-between}header{border-bottom:1px solid var(--line);padding:22px 0}.brand{font:bold 24px Georgia,serif;letter-spacing:-.6px;gap:10px}.brand b{font:600 12px system-ui;letter-spacing:1.1px;border:1px solid #a9c4b8;color:var(--green);padding:3px 6px;border-radius:4px}.status,small,.meta,footer{font-size:14px;color:var(--dim)}.status:before{content:"";display:inline-block;background:#98a6a0;width:8px;height:8px;margin-right:8px;border-radius:100%}.status.on:before{background:#23845b}
+h1,h2{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;line-height:1.3}h1{font-size:clamp(36px,5vw,55px);letter-spacing:.02em}h2{font-size:clamp(24px,3vw,31px)}h3{font-size:17px}#entry{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;min-height:clamp(480px,72vh,740px);gap:5vw;padding:8vh 0}.kicker{font:600 12px/1.6 system-ui;letter-spacing:2.6px;color:var(--green);margin-bottom:18px}.intro{margin:22px 0 32px;max-width:29em;color:#425d54;font-size:17px;line-height:1.9}.art{max-width:460px;justify-self:center;width:100%;height:auto}.secondary{font-size:15px}.heroBtn{padding:13px 22px}.heroBtn span{margin-left:18px;font-size:18px}.hint{margin-top:20px;line-height:1.8;max-width:38em}#offline{margin:28px 0 0;color:var(--dim);font-size:14px}#offline input{max-width:100%;margin-top:13px}.notice{font-size:15px;padding:12px 0;color:var(--green);white-space:pre-line;overflow-wrap:anywhere}.issue,.warning{color:var(--warn)}.flag{border-radius:50%;font:bold 14px/20px Arial;text-align:center;display:inline-block;background:var(--warn);color:white;min-width:20px;flex-shrink:0}.warning{display:flex;align-items:baseline;gap:8px;font-size:15px}
+#bridge{max-width:570px;padding:65px 0}#bridge p{margin:18px 0}.bar{margin:30px 0 18px}.bar button,.bar a,.bar select{font-size:14px}nav{gap:18px;border-bottom:1px solid var(--line);margin:0 0 16px}nav button{border:0;color:var(--dim);border-radius:0;background:transparent;padding:10px 0;font-size:15px}nav button[aria-pressed=true]{box-shadow:inset 0 -2px var(--green);color:var(--green);font-weight:650}.columns{display:grid;grid-template-columns:minmax(275px,34%) minmax(0,1fr);gap:4%;align-items:start}#list{max-height:calc(100vh - 282px);min-height:180px;overflow:auto;padding-right:5px}.item{width:100%;display:block;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;text-align:left;padding:14px 12px;font-size:15px}.item[aria-current=true]{background:#e9f2ed;box-shadow:inset 3px 0 var(--green)}.rowHead{align-items:baseline;gap:8px;flex-wrap:nowrap}.pct{font:600 14px/1.4 system-ui;font-variant-numeric:tabular-nums;white-space:nowrap}.track{display:block;height:6px;margin:9px 0 4px;border-radius:4px;background:#e0e8e4;overflow:hidden}.track i{display:block;height:100%;background:#ed8525}.track i.near{background:#e4b820}.track i.done{background:#27814e}#search{width:100%;font-size:15px;margin-bottom:7px}#detail{padding:8px 0;overflow-wrap:anywhere}.section{padding:20px 0;border-bottom:1px solid var(--line);display:grid;gap:10px}.section:first-child{padding-top:0}.section h3{color:var(--green);font-size:15px}.links{gap:12px 19px;margin:6px 0;font-size:15px}textarea{width:100%;resize:vertical;display:block;padding:12px;min-height:115px}.log{padding:12px 0;border-top:1px solid var(--line);white-space:pre-wrap}.reply{padding:10px 14px;margin-top:10px;background:var(--mist);border-left:3px solid #73a28c}.note{white-space:pre-line}#back{display:none}.quiet{margin:16px 0;font-size:14px;color:var(--dim)}.rowHead b{font-weight:600}.actions{gap:9px}.actions>*{font-size:15px}footer{border-top:1px solid var(--line);padding:18px 0;margin-top:32px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}footer a{color:inherit}.nowrap{white-space:nowrap}#mode{font-size:14px}
+@media(max-width:790px){#entry{display:block;padding:12vh 0 8vh;min-height:66vh}.art{display:none}.intro{font-size:16px}.columns{display:block}#list{overflow:visible;max-height:none}.opened aside,#detail{display:none}.opened #detail,.opened #back{display:block}.opened #back{margin-bottom:22px}.bar{margin-top:22px}.flex{gap:10px 14px}nav{gap:14px}nav button{font-size:14px}header{padding:17px 0}.bar h2{font-size:23px}.wrap{width:90vw}.brand{font-size:21px}#entry .flex{gap:18px}.bar button,.actions button{padding:8px 12px}footer{font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">Lei Gao <b>AI</b></div><span id="status" class="status">未连接</span></header>
+<noscript>请启用 JavaScript 后重新打开工作台。</noscript>
+<main>
+<section id="entry">
+<div>
+<div class="kicker">RESEARCH DESK</div>
+<h1>研究工作台</h1>
+<p class="intro">查看研究进度，逐篇审阅文稿。批注、修改要求和验收决定都会记在对应的项目里。</p>
+<div class="flex"><button class="primary heroBtn" id="connect">连接私人工作台<span aria-hidden="true">↗</span></button><a class="secondary" id="direct">在当前页登录</a></div>
+<p class="hint meta" id="loginHint">使用本人的 ChatGPT 账号登录。在新窗口确认连接后，回到本页审查。</p>
+<div id="startMsg" class="notice" role="status"></div>
+<details id="offline"><summary>无法连接时，打开本地研究档案</summary><p class="hint">选择已导出的研究档案 JSON。离线意见可以导出，暂不写入服务器。</p><input type="file" id="file" accept=".json,application/json" aria-label="选择本地研究档案"></details>
+</div>
+<svg class="art" viewBox="0 0 450 404" aria-hidden="true" fill="none">
+<circle cx="223" cy="203" r="182" fill="#eef5f0"/><g transform="rotate(9 221 203)"><rect x="126" y="64" width="215" height="287" fill="#d6e6da" stroke="#aac3b7"/></g>
+<g transform="rotate(-5 220 208)">
+<path fill="#fff" stroke="#7b9f8f" stroke-width="1.3" d="M94 47h198l28 28v267H94z"/><path d="M292 48v28h28" stroke="#7b9f8f" fill="#e4ede6"/>
+<path stroke="#275d4b" stroke-width="7" d="M122 89h107m-107 16h75"/><path d="M122 130h168M122 145h141M122 160h158M122 175h121M122 289h166M122 303h136" stroke="#b4c7bf" stroke-width="3"/>
+<path d="M123 192v77h155" stroke="#87a99a"/><path d="M128 250l36-23 31 9 40-30 33 7" stroke="#16604b" stroke-width="3.5" stroke-linejoin="round"/><g fill="#16604b"><circle cx="164" cy="227" r="5"/><circle cx="195" cy="236" r="5"/><circle cx="235" cy="206" r="5"/></g>
+<path d="M153 160h77" stroke="#f1ca61" opacity=".65" stroke-width="11"/>
+</g>
+<circle cx="309" cy="255" r="58" fill="#145341"/><path d="M282 255l19 18 36-39" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</section>
+<section id="bridge" hidden>
+<h2 id="bridgeTitle">确认连接</h2><p id="bridgeText">允许你刚打开的 lei-gao.com 工作台在本次连接中查看私人项目、读取批注并提交审查意见。请只在自己的设备上连接。</p>
+<div class="flex"><button id="allow" class="primary">允许本次连接</button><button id="standalone">只在这里审查</button></div><p id="handshake" role="status"></p></section>
+<div id="app" hidden>
+<div class="bar"><h2>项目审查</h2><div class="flex"><span id="mode"></span><a id="full" target="_blank" rel="noopener noreferrer">原工作台</a><button id="reload">刷新记录</button><button id="disconnect">断开连接</button></div></div>
+<nav id="tabs" aria-label="项目筛选"></nav>
+<div id="messages" role="status" class="notice" hidden></div>
+<div id="columns" class="columns"><aside><input type="search" id="search" placeholder="搜索项目或研究者" aria-label="搜索"><div id="list"></div><p class="quiet">橙色 · 推进中　黄色 · 接近完成<br>绿色 · 已验收　红色 ！ · 需核查</p></aside>
+<article id="detail"><button id="back">‹ 返回项目</button><div id="paper"></div></article></div>
+</div>
+</main>
+<footer><span>Lei Gao AI　·　私人研究档案</span><a href="https://lei-gao.com/" rel="noopener noreferrer">个人主页 ↗</a></footer>
+</div>
+<script>'use strict';
+(()=>{
+const HOME='https://lei-gao.com', PRIVATE='https://lei-gao-research-desk.wgaoleiw.chatgpt.site', ENTRY=PRIVATE+'/review.html';
+const owner=location.origin===PRIVATE, home=location.origin===HOME;
+const $=id=>document.getElementById(id), uuid=()=>crypto.randomUUID();
+function make(tag,txt,cls){const a=document.createElement(tag);if(txt!=null)a.textContent=String(txt);if(cls)a.className=cls;return a}
+function btn(title,fn,cls){const b=make('button',title,cls);b.type='button';b.onclick=fn;return b}
+function link(name,url){const a=make('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function message(id,txt,issue=false){const z=$(id);if(!z)return;z.textContent=txt;z.hidden=!txt;z.classList.toggle('issue',issue)}
+function status(txt,on=false){$('status').textContent=txt;$('status').classList.toggle('on',on)}
+function page(id){for(const t of ['entry','bridge','app'])$(t).hidden=id!==t}
+function date(){return new Intl.DateTimeFormat('zh-CN',{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Asia/Shanghai'}).format(new Date())}
+$('direct').href=ENTRY;$('full').href=PRIVATE+'/desk.html';
+let pop,nonce,hand=false,connected=false,remoteAllowed=false,timer,watch,mode='',data,tab='projects',selected='',busy=false;
+const waiting=new Map(), drafts=new Map(), offlineNotes=[];
+const actions=new Map([['memo','批注'],['instruction','要求修改'],['question','提问']]);
+const valid=a=>a&&typeof a==='object'&&['memo','instruction','question','paper-accept','paper-reopen'].includes(a.action);
+async function request(body){
+ if(!owner||body&&!valid(body))throw Error('请在私人工作台登录。')
+ let res
+ try{res=await fetch('/api/reader',{method:body?'POST':'GET',credentials:'same-origin',cache:'no-store',redirect:'error',headers:{'Content-Type':'application/json','X-Desk':'review'},body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(22000)})}
+ catch{throw Error('暂时无法连接。请检查网络或重新登录，保存状态请刷新核对。')}
+ if(!(res.headers.get('content-type')||'').includes('application/json'))throw Error('登录已失效，请重新登录。')
+ const value=await res.json();if(!res.ok)throw Error(value.error||'服务器未确认，请刷新后核对。')
+ return value
+}
+function send(to,origin,kind,extra={}){if(to&&!to.closed)to.postMessage({channel:'desk-review-1',nonce,kind,...extra},origin)}
+const toPop=(kind,extra)=>send(pop,PRIVATE,kind,extra)
+const toSite=(kind,extra)=>send(window.opener,HOME,kind,extra)
+function rpc(body){
+ if(mode==='direct')return request(body)
+ if(mode!=='bridge'||!connected||!pop||pop.closed)return Promise.reject(Error('连接已断开，请重新连接。'))
+ return new Promise((resolve,reject)=>{
+  const id=uuid(), timeout=setTimeout(()=>{waiting.delete(id);reject(Error('尚未收到确认，请刷新记录核对。'))},28000)
+  waiting.set(id,{resolve,reject,timeout})
+  toPop('request',{id,body})
+ })
+}
+function clearLink(){
+ clearTimeout(timer);clearInterval(watch);connected=false;hand=false;remoteAllowed=false;
+ for(const a of waiting.values()){clearTimeout(a.timeout);a.reject(Error('连接已断开，请重新连接。'))}
+ waiting.clear()
+}
+function lost(){
+ clearLink();status('未连接');$('connect').disabled=false
+ if(data&&mode==='bridge'){
+  message('messages','连接已断开。草稿仍在本页，重新连接后再保存。',true)
+  $('reload').textContent='重新连接'
+ }else message('startMsg','请在打开的私人页面继续审查，或选择“在当前页登录”。')
+}
+function connect(){
+ if(!home){location.assign(ENTRY);return}
+ if(mode==='offline'&&offlineNotes.length&&!confirm('请先导出离线意见。仍要离开吗？'))return
+ clearLink();nonce=uuid();pop=window.open(ENTRY+'#connect='+nonce,'_blank','popup,width=610,height=550,resizable=yes,scrollbars=yes')
+ if(!pop){message('startMsg','新窗口被浏览器拦截，请使用“在当前页登录”。',true);return}
+ status('等待登录');$('connect').disabled=true;message('startMsg','请在新窗口中登录并允许本次连接。若浏览器隔离了两个窗口，可直接在新窗口审查。')
+ timer=setTimeout(()=>{if(!connected){$('connect').disabled=false;message('startMsg','若登录后没有返回本页，请在已打开的私人页面直接审查。')}},30000)
+ watch=setInterval(()=>{if(pop?.closed)lost()},1300)
+}
+$('connect').onclick=connect
+window.addEventListener('message',async e=>{
+ const m=e.data
+ if(!nonce||!m||m.channel!=='desk-review-1'||m.nonce!==nonce)return
+ if(home&&e.origin===PRIVATE&&e.source===pop){
+  if(m.kind==='hello'){toPop('ack');return}
+  if(m.kind==='stop'){lost();return}
+  if(m.kind==='ready'&&!connected){
+   connected=true;clearTimeout(timer);mode='bridge';$('connect').disabled=false;$('reload').textContent='刷新记录'
+   await refresh();return
+  }
+  if(m.kind==='response'&&connected&&waiting.has(m.id)){
+   const task=waiting.get(m.id);clearTimeout(task.timeout);waiting.delete(m.id)
+   if(m.error)task.reject(Error(m.error));else task.resolve(m.value)
+  }
+ }else if(owner&&e.origin===HOME&&e.source===window.opener){
+  if(m.kind==='ack'&&!hand){hand=true;clearTimeout(timer);$('allow').hidden=false;message('handshake','');return}
+  if(m.kind==='stop'){clearLink();nonce=null;window.close();location.replace(ENTRY);return}
+  if(m.kind==='request'&&remoteAllowed&&hand&&typeof m.id==='string'&&m.id.length===36){
+   const token=nonce
+   try{
+    if(m.body!==undefined&&!valid(m.body))throw Error('操作不支持。')
+    const value=await request(m.body)
+    if(token===nonce&&remoteAllowed)toSite('response',{id:m.id,value})
+   }catch(err){if(token===nonce&&remoteAllowed)toSite('response',{id:m.id,error:err.message})}
+  }
+ }
+})
+function standalone(){
+ if(nonce)toSite('stop');clearLink();nonce=null;history.replaceState(null,'',location.pathname)
+ mode='direct';page('entry');$('connect').disabled=false;$('connect').textContent='重新读取';$('connect').onclick=()=>refresh()
+ $('direct').hidden=true;$('loginHint').textContent='正在读取私人工作台。登录过期时，请刷新页面。'
+ refresh()
+}
+function bridge(){
+ page('bridge');$('allow').hidden=true;message('handshake','正在核对来源…')
+ $('standalone').onclick=standalone
+ $('allow').onclick=()=>{
+  if(!hand||!window.opener||window.opener.closed)return standalone()
+  remoteAllowed=true;toSite('ready');status('已连接',true)
+  $('bridgeTitle').textContent='连接已建立';$('bridgeText').textContent='请保留这个窗口，回到 lei-gao.com 审查。关闭窗口将断开同步。'
+  $('allow').hidden=true;$('standalone').textContent='断开并在这里审查'
+  watch=setInterval(()=>{if(!window.opener||window.opener.closed){clearLink();location.replace(ENTRY)}},1800)
+  try{window.opener.focus()}catch{}
+ }
+ toSite('hello');timer=setTimeout(()=>{if(!hand)standalone()},2300)
+}
+function ensure(r){
+ if(!r||!Array.isArray(r.projects)||!Array.isArray(r.pool)||!Number.isSafeInteger(r.revision))throw Error('未收到完整的研究档案。')
+ return r
+}
+async function refresh(){
+ if(busy)return
+ if(mode==='bridge'&&!connected)return connect()
+ busy=true;$('reload').disabled=true;status('读取中…')
+ try{data=ensure(await rpc());render();message('messages','');message('startMsg','')}
+ catch(e){status('未同步');message(data?'messages':'startMsg',e.message,true)}
+ finally{busy=false;$('reload').disabled=false}
+}
+$('reload').onclick=refresh
+$('disconnect').onclick=()=>{
+ if(busy)return
+ if((offlineNotes.length||[...drafts.values()].some(x=>x.note))&&!confirm('有尚未同步的意见，确认离开吗？'))return
+ if(mode==='bridge')toPop('stop')
+ clearLink();drafts.clear();offlineNotes.length=0;data=null
+ location.replace(home?HOME+'/ai/':HOME+'/ai/')
+}
+window.addEventListener('beforeunload',e=>{if(offlineNotes.length||[...drafts.values()].some(x=>x.note)){e.preventDefault();e.returnValue=''}})
+window.addEventListener('pagehide',()=>{if(home&&connected)toPop('stop');if(owner&&remoteAllowed)toSite('stop')})
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+const hasTasks=p=>p.log.some(x=>x.state==='queued')
+function tabs(){
+ const p=data.projects
+ return [['projects','已立项',p],['review','待验收',p.filter(x=>x.score===95&&x.edition)],['warnings','预警',p.filter(x=>x.warning)],['tasks','待处理',[...p,...data.pool].filter(hasTasks)],['pool','备选',data.pool]]
+}
+function render(){
+ page('app');const offline=mode==='offline'
+ status(offline?'离线 · 未同步':'已连接 · 本人可见',!offline)
+ $('mode').textContent=offline?'本地副本':'北京时间 '+date()+' 更新'
+ $('full').hidden=offline;$('reload').hidden=offline;$('disconnect').textContent=offline?'关闭档案':'断开连接'
+ $('tabs').replaceChildren()
+ for(const [key,label,arr] of tabs()){
+  const b=btn(label+' '+arr.length,()=>{if(busy)return;tab=key;selected='';$('search').value='';$('columns').classList.remove('opened');render()})
+  b.setAttribute('aria-pressed',String(tab===key));$('tabs').append(b)
+ }
+ if(offline)$('tabs').append(btn('导出离线意见',download))
+ drawList()
+}
+function drawList(){
+ const term=$('search').value.toLowerCase().trim()
+ const rows=tabs().find(x=>x[0]===tab)[2].filter(p=>[p.title,p.who,p.question,p.result,p.warning].join(' ').toLowerCase().includes(term))
+ const box=$('list');box.replaceChildren()
+ if(!rows.some(p=>p.key===selected))selected=rows[0]?.key||''
+ if(!rows.length){box.append(make('p',term?'没有匹配的项目。':'这里暂时没有项目。','quiet'));$('columns').classList.remove('opened')}
+ for(const p of rows){
+  const b=btn('',()=>{if(busy)return;selected=p.key;$('columns').classList.add('opened');drawList();if(matchMedia('(max-width:790px)').matches)$('detail').scrollIntoView({block:'start'})},'item')
+  const row=make('span',null,'rowHead')
+  b.setAttribute('aria-current',String(selected===p.key))
+  if(p.warning){const f=make('span','!','flag');f.setAttribute('aria-label','有预警');row.append(f)}
+  row.append(make('b',p.title),make('span',p.score!=null?p.score+'%':'','pct'));b.append(row)
+  if(p.score!=null){
+   const meter=make('span',null,'track'),fill=make('i',null,p.score===100?'done':p.score>=70?'near':'')
+   fill.style.width=p.score+'%';meter.append(fill);b.append(meter)
+  }
+  b.append(make('small',(hasTasks(p)?'待处理 · ':'')+(drafts.get(p.key)?.note?'有草稿 · ':'')+(p.stage||'')));box.append(b)
+ }
+ drawPaper(rows.find(p=>p.key===selected))
+}
+$('search').oninput=()=>{if(!busy)drawList()}
+$('back').onclick=()=>{if(busy)return;$('columns').classList.remove('opened');$('list').querySelector('[aria-current=true]')?.scrollIntoView({block:'center'})}
+function drawPaper(p){
+ const box=$('paper');box.replaceChildren();if(!p)return
+ const offline=mode==='offline'
+ function section(){const s=make('section',null,'section');box.append(s);return s}
+ const head=section();head.append(make('h2',p.title),make('p',[p.who,p.score!=null?p.score+'%':'',p.stage].filter(Boolean).join(' · '),'meta'))
+ if(p.warning){const w=make('p',null,'warning');w.append(make('span','!','flag'),make('span',p.warning));head.append(w)}
+ if(p.question)head.append(make('p',p.question))
+ if(p.result)head.append(make('h3','研究进展'),make('p',p.result,'note'))
+ if(p.scope)head.append(make('p',(p.edition?'验收范围　':'研究范围　')+p.scope,'meta'))
+ if(!p.edition&&p.next)head.append(make('p','下一步　'+p.next,'meta'))
+ if(p.edition&&!offline){
+  const links=make('div',null,'links'),root=PRIVATE+'/review-files/'
+  links.append(link('中文审查稿 · 第 '+p.sheet+' 页',root+'review.pdf#page='+p.sheet),link('论文全文 · 第 '+p.page+' 页起',root+'papers.pdf#page='+p.page),link('复算包',root+'code.zip'),link('全部文稿',root+'manuscripts.zip'))
+  head.append(links)
+ }
+ const form=section(), d=drafts.get(p.key)||{note:'',action:'memo'}
+ const select=make('select');select.setAttribute('aria-label','意见类型')
+ for(const [key,label] of actions)select.append(new Option(label,key))
+ select.value=d.action
+ const field=make('textarea');field.maxLength=1400;field.placeholder='写下意见。涉及文稿时，可以注明页码、段落或图表。';field.setAttribute('aria-label','审查意见');field.value=d.note
+ function keep(){d.note=field.value;d.action=select.value;d.id=null;drafts.set(p.key,d)}
+ select.onchange=keep;field.oninput=keep
+ const tools=make('div',null,'flex actions')
+ const save=btn(offline?'保留离线意见':'保存意见',()=>submit(select.value),'primary')
+ tools.append(select,save)
+ if(p.edition&&!offline){
+  const accepted=p.score===100
+  tools.append(btn(accepted?'撤回验收':'验收工作稿',()=>{
+   if(field.value.trim()){message('receipt','请先保存所写意见，再单独确认验收状态。',true);return}
+   const note=accepted?'撤回内部验收，进度恢复至 95%？':'我已审阅《'+p.title+'》并认可本版工作稿及所列证据范围。'+(p.warning?'\n预警仍会保留。':'')+'\n确认仅作内部验收？'
+   if(confirm(note))submit(accepted?'paper-reopen':'paper-accept')
+  }))
+ }
+ const receipt=make('div',null,'notice');receipt.id='receipt';receipt.setAttribute('role','status');receipt.hidden=true
+ form.append(make('h3','审查意见'),field,tools,make('small',offline?'离线意见只保留在本页，关闭前请导出。':'批注存入项目记录。提问和修改要求同时进入待处理清单，等待在对话中处理。'),receipt)
+ const history=section();history.append(make('h3','工作记录'))
+ if(!p.log.length)history.append(make('span','暂无记录。','meta'))
+ for(const x of p.log){
+  const r=make('div',null,'log')
+  const desc=[x.at,x.by,x.label,({queued:'待处理',answered:'已回复',archived:'已归档'})[x.state]].filter(Boolean).join(' · ')
+  r.append(make('small',desc),make('p',x.note))
+  if(x.reply)r.append(make('div','回复　'+(x.updated||'')+'\n'+x.reply,'reply'))
+  history.append(r)
+ }
+ async function submit(action){
+  if(busy)return
+  const note=field.value.trim()
+  if(actions.has(action)&&!note){field.focus();message('receipt','请写下具体意见。');return}
+  if(d.last!==action||!d.id)d.id=uuid()
+  d.last=action;drafts.set(p.key,d)
+  const payload={action,note,id:d.id,key:p.key,previous:data.revision,edition:p.edition||''}
+  if(offline){
+   offlineNotes.push({...payload,title:p.title,at:new Date().toISOString()})
+   p.log.unshift({note,at:date(),by:'离线 · 未同步',label:actions.get(action)})
+   drafts.delete(p.key);render();message('receipt','已留在本页。请导出离线意见。');return
+  }
+  busy=true;field.disabled=true;select.disabled=true;for(const b of tools.querySelectorAll('button'))b.disabled=true
+  message('receipt','正在保存并核对记录…')
+  try{
+   const ack=await rpc(payload)
+   const fresh=ensure(await rpc())
+   const check=[...fresh.projects,...fresh.pool].find(z=>z.key===p.key)
+   if(ack.id!==payload.id||!check?.log.some(x=>x.id===payload.id))throw Error('未能回读这条记录，请先刷新核对。')
+   data=fresh;drafts.delete(p.key);selected=p.key;tab=data.projects.some(z=>z.key===p.key)?'projects':'pool';$('search').value='';render()
+   message('messages','');message('receipt','已保存并回读 · '+ack.at+'（北京时间）'+(['instruction','question'].includes(action)?' · 已进入待处理清单':''))
+  }catch(e){message('receipt',e.message,true)}
+  finally{busy=false;field.disabled=false;select.disabled=false;for(const b of tools.querySelectorAll('button'))b.disabled=false}
+ }
+}
+function download(){
+ if(!offlineNotes.length){message('messages','暂无已保留的离线意见。');return}
+ const href=URL.createObjectURL(new Blob([JSON.stringify({format:'lei-gao-review/1',synced:false,items:offlineNotes},null,2)],{type:'application/json'}))
+ const a=make('a');a.href=href;a.download='审查意见.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),3000)
+}
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return
+ try{
+  if(f.size>50000000)throw Error()
+  const r=JSON.parse((await f.text()).replace(/^\uFEFF/,''));if(r.format!=='lei-gao-desk/1')throw Error()
+  function convert(p){
+   if(!p||typeof p.key!=='string'||typeof p.title!=='string')throw Error()
+   return {key:p.key,title:p.short||p.title,stage:p.stage,who:p.who,question:p.question,result:p.result,next:p.remaining||p.next,score:Number.isInteger(p.progress)&&p.progress>=0&&p.progress<=100?p.progress:null,log:(p.log||[]).slice(0,60).map(x=>({note:x.note||x.content||String(x),label:x.label,at:x.at}))}
+  }
+  const snapshot={projects:r.projects.map(convert),pool:r.pool.map(convert),revision:0}
+  if(pop&&!pop.closed)toPop('stop');clearLink();nonce=null;mode='offline';data=snapshot;render();message('messages','本地档案快照，仅反映导出时的进度。')
+ }catch{message('startMsg','请选择从工作台导出的研究档案 JSON。',true)}
+}
+if(window.top!==window.self){document.body.textContent='请在独立窗口打开工作台。';return}
+if(owner){
+ const match=/^#connect=([0-9a-f-]{36})$/.exec(location.hash)
+ if(match&&window.opener){nonce=match[1];bridge()}else standalone()
+}else if(!home){$('connect').textContent='前往私人工作台';$('direct').hidden=true}
+})();
+</script>
+</body>
+</html>
